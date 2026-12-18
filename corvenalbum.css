@@ -1,0 +1,677 @@
+@font-face{
+    font-family: "Chakra Petch SemiBold" ;
+    src: url("font/Chakra_Petch/ChakraPetch-SemiBold.ttf")
+}
+ 
+@font-face{
+    font-family: "Chakra Petch BoldItalic" ;
+    src: url("font/Chakra_Petch/ChakraPetch-BoldItalic.ttf")
+}
+
+@font-face{
+    font-family: "Neuton" ;
+    src: url("font/Neuton/Neuton-Regular.ttf")
+}
+
+@font-face{
+    font-family: "Bitcount" ;
+    src: url("font/Bitcount_Grid_Double/BitcountGridDouble-Light.ttf")
+}
+
+body {
+    background: rgb(250, 230, 245);
+    margin: 0;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top:0;
+    background: #36538e
+}
+
+nav ul {
+    display: flex;
+}
+
+nav li {
+    padding: 12px;
+    font-size: 20px;
+    padding-right: 60px;
+    font-family: "Chakra Petch SemiBold",Arial, sans-serif;
+
+}
+
+ul li a:hover {
+    background-color: #94aad6;
+    padding: 10px 10px;
+    color:#36538e;
+}
+
+li a:link {
+    color:#94aad6;
+    text-decoration: none;
+}
+
+li a:visited {
+    color:#94aad6;
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left:30px;
+
+}
+
+h1 {
+    color: rgb(203, 63, 171);
+    font-size: 30px;
+    font-family: "Bitcount",Arial, sans-serif;
+}
+
+h2 {
+    font-family: "Chakra Petch SemiBold",Arial, sans-serif;
+}
+
+h3 {
+    font-family: "Chakra Petch SemiBold",Arial, sans-serif;
+}
+
+h4 {
+    font-family: "Chakra Petch BoldItalic", Arial, Helvetica, sans-serif;
+}
+
+footer {
+    background: #36538e;
+    text-align: center;
+    height: 100%;
+    color:rgb(203, 209, 255);
+}
+
+footer img {
+    width: 90px;
+    height: auto;
+}
+
+#contact {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+#contact a {
+    font-size: 30px;
+}
+
+#contact a:link {
+    color:#94aad6;
+}
+
+#contact a:visited {
+    color:#94aad6;
+}
+
+p {
+    font-family: "Neuton", Georgia, serif;
+}
+
+ol {
+   font-family: "Neuton", Georgia, serif;
+
+}
+
+/* HOME PAGE ======================================= */
+#banner img {
+    width: 100%;
+    height: auto;
+}
+
+#info-box {
+    display: flex;         
+    align-items: center;    
+    width: 1400px;
+    margin: 0px 100px;  
+}
+
+.info-text p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.album-art img {
+    display: block;
+    width: 900px;
+    height: auto;
+}
+
+#button-info{
+    display: inline-block;
+    margin-top: 28px;
+    padding: 30px 70px;
+    border: 1px solid #111;
+    background: #fccfe6;
+    font-style: italic;
+    font-size: 25px;
+}
+
+#button-info:link {
+    color: black;
+    text-decoration: none;
+}
+
+#button-info:visited {
+    color: black;
+}
+
+#sell-box {
+    width: 1300px;
+    margin: 0 auto;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+}
+
+.item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.item p {
+    margin: 12px 0 0;
+    font-size: 14px;
+    text-align: center;
+}
+
+#button-sell {
+    margin-top: 20px;
+    grid-column: 1 / -1;
+    display: block;
+    text-align: center;
+    padding: 18px;
+    border: 1px solid #111;
+    background: #e98dbd;
+    font-style: italic;
+    font-size: 20px;
+}
+
+#button-sell:link {
+    color: black;
+    text-decoration: none;
+}
+
+#button-sell:visited {
+    color: black;
+}
+
+#genre-box {
+    padding: 24px;
+    background-image: url(img/index-background.jpg);
+    margin-top: 100px;
+}
+
+#citypop {
+    gap: 10px 20px;
+    padding: 20px;
+    border-radius: 0.5cm;
+    background: #f0c1d8b3;
+}
+#citypop h2 {
+    font-size: 70px;
+    text-align: center;
+    color: white;
+}
+#citypop p {
+    font-size: 19px;
+    margin: -30px 80px 40px 80px;
+    color: white;
+}
+
+#citypop img {
+    display: block;
+    margin: auto;
+    width: 100%;
+}
+
+#listen {
+    color: white;
+    padding: 20px 30px;
+}
+
+#listen h3 {
+    font-size: 40px;
+}
+
+#listen p {
+    margin-top: -40px;
+} 
+
+#listen a{
+    margin-bottom: 250px;
+}
+
+/* DETAIL PAGE ===================================*/
+#detail-banner {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+#detail-banner img {
+    position: absolute;
+    left: 0px;
+    top: 100px;
+    width: 300px;
+    z-index: -1;
+}
+
+#detail-banner h2 {
+    font-size: 150px;
+    line-height: 0.25;
+}
+
+#detail-banner p {
+    font-size: 30px;
+}
+
+#describe {
+    display: flex;         
+    align-items: center;
+    justify-content: space-between;
+    width:100%;     
+    padding: 0px 50px 50px 70px;  
+}
+
+#desTxt {
+    font-size: 50px;
+}
+
+#desTxt p{
+    font-size: 20px;
+    padding-right: 100px;
+}
+
+#coverfrontback  img {
+    display: block;
+    width: 500px;;
+    height: auto;
+    margin-right: 100px;
+}
+
+#traList {
+    display: flex;
+    align-items: flex-start;
+    background-image: url(img/album-tracklist-background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 1196px;
+    gap: 200px;
+}
+
+#poster {
+    padding: 120px 20px 0px 130px;
+    width: 450px;
+}
+
+#songs {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    padding: 30px 200px 0px 20px;
+}
+
+#songs h3 {
+    font-size: 70px;
+}
+
+#songtop3 {
+    display: flex;
+    gap: 40px;
+    padding: 0px 30px;
+}
+
+#top {
+    font-size:50px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+}
+
+#song1 {
+    flex: 1;
+    background:rgb(118, 66, 180);
+    padding: 40px 40px;
+    border-radius: 12px;
+}
+
+#song2 {
+    flex: 1;
+    background: rgb(190, 82, 162);
+    padding: 40px 40px;
+    border-radius: 12px;
+}
+
+#song3 {
+    flex: 1;
+    background: rgb(91, 104, 199);
+    padding: 40px 40px;
+    border-radius: 12px;
+}
+
+.listen {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 50px;
+    background-color: #d3d4fb;
+    color: black;
+    font-style: italic;
+    text-decoration: none;
+}
+
+#song1 a {
+    background:rgb(223, 196, 255);
+    border-radius: 24px;
+    color:#220536;
+}
+
+#song2 a {
+    background: rgb(255, 192, 237);
+    border-radius: 24px;
+    color:#390621;
+}
+
+#song3 a {
+    background: rgb(192, 199, 255);
+    border-radius: 24px;
+    color:#051637;
+}
+
+#song1 h4 {
+    font-size: 50px;
+    color:#220536;
+}
+
+#song1 p {
+    font-size: 30px;
+    color: #380a57;
+    padding: auto auto;
+    white-space: pre-line;
+}
+
+#song2 h4 {
+    font-size: 50px;
+    color:#420726;
+}
+
+#song2 p {
+    font-size: 30px;
+    color:#530c32;
+    white-space: pre-line;
+}
+
+#song3 h4 {
+    font-size: 50px;
+    color:#061b44;
+}
+
+#song3 p {
+    font-size: 30px;
+    color:#0b265d;
+    white-space: pre-line;
+}
+
+/* MERCHANDISE ==========================================*/
+#bannerBack {
+    background-image: url(img/merch-banner-background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 900px;
+}
+#titleBanner {
+    font-size: 100px;
+    color: #f083b0;
+    margin: 0 30px 10px 30px;
+    padding-top: 120px;
+    height:100%;
+}
+
+#textBanner {
+    font-size: 30px;
+    color: #ffe0e9;
+    margin: 0px 30px 190px 30px;
+    max-width: 900px;
+}
+
+#order {
+    background: pink;
+    border-radius: 30px; 
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 80px 0 80px 0;
+    padding: 40px 60px;
+    border-radius: 12px;
+    justify-content: space-between;
+}
+
+#include img {
+    width: 200px;
+}
+
+#include p {
+    font-size: 30px;
+    color:rgb(180, 85, 132);
+}
+
+#cd {
+   width: 100%;
+   height: auto;
+}
+
+#postersell {
+    width: 200px;
+    height: auto;
+}
+
+#insertsell {
+    max-width: 100%;
+    width: 400px;
+    height: auto;
+}
+
+#sellAlbum h3 {
+    font-size: 90px;
+    margin-top: 30px;
+    color:rgb(180, 85, 132);
+    text-align: center;
+    line-height: 80px;
+}
+
+#sellAlbum p {
+    font-size: 20px;
+    margin-top: -50px;
+    text-align: center;
+}
+
+#sellAlbum a {
+    display: block;
+    text-align: center;
+    border-radius: 24px;
+    padding: 15px;
+    background: #e98dbd;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.cart {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 30px;
+    background-color: #d3d4fb;
+    color: black;
+    font-style: italic;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#sellAlbum a {
+    background: rgb(180, 85, 132);
+    color: white;
+}
+
+#sellClothes {
+    margin: 0 30px 60px 30px;
+    color: #1a1a6e;
+}
+
+#sellClothes h3 {
+    font-size: 100px;
+    color: rgb(4, 4, 111);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.clothing {
+    background: rgb(160, 165, 213);
+    width: 650px;
+    height: 650px;
+    border-radius: 100px;
+    justify-content: space-between;
+    gap: 40px;
+    margin-left: 30px;
+    margin-bottom: 100px;
+}
+
+.clothing img {
+    width: 350px;
+    height: auto;
+    margin-left: 140px;
+    margin-top: 40px;
+}
+
+.clothing h4 {
+    font-size: 50px;
+    text-align: center;
+    margin-top: 3px;
+}
+
+.clothing p {
+    margin-top: -60px;
+    font-size: 20px;
+    text-align: center
+}
+
+.clothing a {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    margin: 30px 100px 20px 100px;
+    border-radius: 24px;
+    font-size: 20px;
+}
+
+#itemlist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+#items h3 {
+    color: rgb(33, 65, 125);
+    font-size: 100px;
+    margin-left: 50px
+    
+}
+
+#itemlist {
+    background:rgb(118, 148, 202);
+    height: 500px;
+    margin-top: -60px;
+}
+
+.thing {
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.thing img {
+    width: 300px;
+}
+
+.thing h4 {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(38, 63, 109);
+}
+
+.thing p {
+    margin-top: -30px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.thing a{
+    display: block;
+    text-align: center;
+    font-size: 15px;
+    margin: 10px 50px 10px 50px;
+}
+
+#ticket {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+    box-sizing: border-box;
+    margin-top: 70px;
+    padding: 30px 60px;
+    width: 100%;
+    height: 200;
+    background-image: url("img/album-background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#ticket h3 {
+    font-size: 80px;
+    margin-bottom: 10px;
+    color:rgb(68, 11, 30);
+}
+
+#descriTicket {
+    flex:1;
+    text-align: center;
+}
+
+#descriTicket a {
+    background:rgb(212, 81, 125);
+    color:rgb(255, 214, 248);
+    font-size: 20px;
+}
+
+#descriTicket p {
+    font-size: 30px;
+    color: white;
+}
+
+#ticket img {
+    display: block;
+    max-width: 800px;
+    margin: 0 auto 10px;
+    padding-top: 50px;
+}
